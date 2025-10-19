@@ -1,0 +1,1 @@
+A learning project testing basic html skills by creating a simple website with recipes.
